@@ -1,3 +1,8 @@
+import pharmacy from '@/assets/images/pharmacy.png'
+import property from '@/assets/images/property.png'
+import cloud from '@/assets/images/cloud.png'
+import hospital from '@/assets/images/hospital.png'
+
 export const personalData = {
   name: 'Syed Moiz Shah',
   email: 'moizshahsyed7@gmail.com',
@@ -37,29 +42,66 @@ export const projectsData = [
   {
     id: 1,
     title: 'Pharmacy Management System',
-    description: 'Complete pharmacy solution with inventory tracking, sales, purchase modules, and reporting',
-    technologies: ['Laravel', 'Vue.js', 'MySQL', 'Tailwind CSS'],
-    image: 'https://picsum.photos/400/300?random=1'
+    description:
+      'Comprehensive pharmacy management solution featuring inventory control, point-of-sale operations, purchasing, supplier management, customer records, stock tracking, financial reporting, and role-based access control.',
+    contribution:
+      'Contributed to developing multiple business modules, implemented RESTful APIs with Laravel, built responsive Vue.js interfaces, optimized database queries, and enhanced reporting and inventory workflows while collaborating within a professional development team.',
+    technologies: [
+      'Laravel',
+      'Vue.js',
+      'MySQL',
+      'REST APIs',
+      'Tailwind CSS'
+    ],
+    image: pharmacy
   },
+
   {
     id: 2,
     title: 'Property Management System',
-    description: 'Property listing and management platform with tenant tracking',
-    technologies: ['Laravel', 'Vue.js', 'PostgreSQL', 'Bootstrap'],
-    image: 'https://picsum.photos/400/300?random=2'
+    description:
+      'Property management platform supporting property listings, tenants, brokers, owners, approval workflows, rental operations, and administrative dashboards.',
+    contribution:
+      'Developed and enhanced property management workflows, reusable Vue.js components, backend APIs, database relationships, and administrative features while working collaboratively within a professional development team.',
+    technologies: [
+      'Laravel',
+      'Vue.js',
+      'PostgreSQL',
+      'Bootstrap'
+    ],
+    image: property
   },
+
   {
     id: 3,
-    title: 'Inventory & Stock Management',
-    description: 'Comprehensive inventory system with multi-warehouse support',
-    technologies: ['Laravel', 'Vue.js', 'MySQL', 'REST APIs'],
-    image: 'https://picsum.photos/400/300?random=3'
+    title: 'Cloud Infrastructure Management Platform',
+    description:
+      'Cloud infrastructure management platform integrating third-party cloud services to automate server provisioning, scheduled tasks, infrastructure management, and operational workflows through secure API integrations.',
+    contribution:
+      'Integrated third-party cloud APIs for server provisioning, cron management, infrastructure operations, backend automation, and reliable communication between distributed services.',
+    technologies: [
+      'Laravel',
+      'Vue.js',
+      'REST APIs',
+      'AWS',
+      'PostgreSQL'
+    ],
+    image: cloud
   },
+
   {
     id: 4,
-    title: 'Dashboard & Reporting System',
-    description: 'Business intelligence dashboard with real-time analytics',
-    technologies: ['Vue.js', 'Laravel', 'Chart.js', 'Tailwind CSS'],
-    image: 'https://picsum.photos/400/300?random=4'
+    title: 'Hospital Management System',
+    description:
+      'Hospital management solution designed to streamline patient records, appointments, staff operations, administrative workflows, and healthcare management through a centralized web application.',
+    contribution:
+      'Participated in developing healthcare management modules, implemented backend functionality, created responsive Vue.js interfaces, optimized database interactions, and improved application performance.',
+    technologies: [
+      'Laravel',
+      'Vue.js',
+      'MySQL',
+      'REST APIs'
+    ],
+    image: hospital
   }
 ]

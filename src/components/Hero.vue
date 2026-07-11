@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { personalData } from '../data'
+import profileImage from '@/assets/images/profile.jpg'
 
 const titles = ['Full Stack Developer', 'Laravel Expert', 'Vue.js Specialist']
 const displayText = ref('')
@@ -46,7 +47,7 @@ onMounted(() => {
       <div class="relative inline-block mb-8">
         <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-indigo-400 via-violet-400 to-cyan-300 blur-2xl opacity-50 scale-110"></div>
         <img
-          :src="personalData.profileImage"
+          :src="profileImage"
           class="relative w-36 h-36 rounded-full mx-auto border-4 border-white shadow-xl object-cover"
           alt="Profile"
         />
