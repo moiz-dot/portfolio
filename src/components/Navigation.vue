@@ -42,12 +42,12 @@ onBeforeUnmount(() => {
       <div class="flex justify-between h-16 items-center">
         <a href="#home" class="flex items-center gap-3">
           <div class="flex gap-1.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+            <!-- <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
             <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> -->
           </div>
           <span class="font-mono text-sm text-slate-500">
-            ~/<span class="font-semibold text-slate-800">msaeed</span><span class="text-violet-500 animate-pulse">_</span>
+            <span class="font-semibold text-slate-800">Syed Muhammad Moiz</span><span class="text-violet-500 animate-pulse">_</span>
           </span>
         </a>
 
